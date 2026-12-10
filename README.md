@@ -12,6 +12,8 @@ My passion is creating games where creativity, gameplay mechanics, and meaningfu
 
 The heart of my entire game design philosophy is summed up this way: _My goal is to create experiences that stay with players long, long after they've put down the controller and moved on to another game._
 
+As a Christian, my faith absolutely influences the stories and themes or other gameplay elements. While I do have several Biblically-based ideas for projects, I'm very focused on making games that have virtually no Christian content and instead taking concepts related to my religion and exploring them on their own terms. For example, a game about a disembodied scientist whose spirit is digitized and must rely upon a "physical" USB character to travel the environment of a city structure inside the computer. The idea is sans all religiousity, but still explores the very concepts of spirit and body as presented in the Biblical texts. I believe that the very act of making high-quality games and understanding the artistic medium, itself, is as much a God-honoring act as is making art that specifically references Christian concepts and stories.
+
 My background also includes professional video game quality assurance, game-production training, and ongoing information technology education through MyComputerCareer.com. I'm also enrolled in GameDevHQ.com, where I intend to resume my game-development training.
 
 ## LEVEL 1: Featured Game Projects
