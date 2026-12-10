@@ -30,7 +30,7 @@ _Your clues: Elevator Action + MacGyver + Get Smart. The answer: A skilled spy w
 
 This project is part of a series of games from the _retro_ era (a very broad and long list, I know) of games, particularly the 80s and 90s, that I want to reimagine for a modern era.
 
-**[View the 10-slide game concept presentation](https://docs.google.com/presentation/d/1dU75eOpc3exmIWpwQAupkBMQ6OgoyeCwy-8niZC75dQ/edit)**
+**[View the "Mr Spy" game concept presentation](https://docs.google.com/presentation/d/1dU75eOpc3exmIWpwQAupkBMQ6OgoyeCwy-8niZC75dQ/edit)**
 
 ### Sunday Driver — In Development
 _An ongoing game project showcasing practical development work and iterative design._
@@ -43,6 +43,8 @@ _Intense SHMUP battles against a self-replicating computer virus inside an ever-
 
 Personified digital and physical computer environments with a focus on managing a growing virus threat in different areas while searching for upgrades and hidden recovery files.
 Wave after wave of third-person shooting sessions balanced against exploration in a digital dungeon.
+
+**[View the "Anti_Virus" game concept presentation](https://docs.google.com/presentation/d/1o8UzYSBm2R2z1rxHD2qnCy2d_CXkCDEY11aIhk6e7fg/edit?usp=sharing)**
 
 ## LEVEL 2: Creative Work
 
