@@ -5,6 +5,9 @@
 
 Self-taught indie developer with over a decade of Construct 3 experience, a background in professional game QA, and a passion for memorable gameplay experiences.
 
+### DISCLAIMER
+This series of repositories is _currently_ still under construction and some sections may be incomplete. Please feel free to ask questions where info seems to be lacking.
+
 ## THE TUTORIAL: SHORT BIOGRAPHY
 My game development journey started as early as elementary school when I began documenting page after page of my ideas for a game I wanted to make. By high school, I took a programming class for the TI-83 graphing calculator, where I was making mini-games in my spare time, all the time. I was learning game documentation and design before I ever knew anything about the professional concepts.
 
