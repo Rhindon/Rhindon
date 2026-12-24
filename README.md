@@ -5,7 +5,7 @@
 
 Self-taught indie developer with over a decade of Construct 3 experience, a background in professional game QA, and a passion for memorable gameplay experiences.
 
-### DISCLAIMER
+#### DISCLAIMER
 This series of repositories is _currently_ still under construction and some sections may be incomplete. Please feel free to ask questions where info seems to be lacking.
 
 ## THE TUTORIAL: SHORT BIOGRAPHY
